@@ -60,19 +60,19 @@ const pageMeta: Record<string, Record<SupportedLanguage, PageMeta>> = {
   },
   find: {
     en: {
-      title: 'Find an Online Running, Cycling or Triathlon Coach | augo',
+      title: 'Find a Running, Cycling or Triathlon Coach or Expert | augo',
       description:
-        'Browse 60+ vetted online running, cycling and triathlon coaches. Compare specialties, languages and credentials, then get matched with the right coach for your goals.',
+        'Browse 60+ vetted running, cycling and triathlon coaches, plus sports physios, nutritionists and mental coaches who work only with endurance athletes. Get matched for free.',
     },
     de: {
-      title: 'Online-Coach für Laufen, Radsport oder Triathlon finden | augo',
+      title: 'Coach oder Experten für Laufen, Radsport, Triathlon finden | augo',
       description:
-        'Über 60 geprüfte Online-Coaches für Laufen, Radsport und Triathlon. Vergleiche Spezialgebiete, Sprachen und Qualifikationen und finde den Coach, der zu deinen Zielen passt.',
+        'Über 60 geprüfte Coaches für Laufen, Radsport und Triathlon, dazu Sportphysios, Ernährungsberater und Mentalcoaches nur für Ausdauersportler. Kostenlos matchen.',
     },
     pt: {
-      title: 'Treinador Online de Corrida, Ciclismo ou Triatlo | augo',
+      title: 'Treinador ou Especialista de Corrida, Ciclismo ou Triatlo | augo',
       description:
-        'Mais de 60 treinadores online verificados de corrida, ciclismo e triatlo. Compare especialidades, idiomas e credenciais e encontre o treinador certo para os seus objetivos.',
+        'Mais de 60 treinadores verificados de corrida, ciclismo e triatlo, além de fisioterapeutas, nutricionistas e coaches mentais só para atletas de endurance. Indicações grátis.',
     },
   },
   pricing: {

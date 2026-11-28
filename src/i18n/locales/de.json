@@ -2,7 +2,7 @@
   "nav": {
     "forCoaches": "Für Coaches",
     "forAthletes": "Für Athleten",
-    "findAMatch": "Coach finden",
+    "findAMatch": "Experten finden",
     "features": "Funktionen",
     "team": "Team",
     "pricing": "Preise",
@@ -221,15 +221,23 @@
     "cookiesMessage": "Dieses Formular verwendet Cookies von Typeform. Bitte akzeptiere Cookies, um das Formular zu laden.",
     "acceptCookies": "Cookies akzeptieren",
     "seo": {
-      "collectionName": "Online-Coach für Laufen, Radsport oder Triathlon finden — augo",
-      "collectionDescription": "Über 60 geprüfte Online-Coaches für Laufen, Radsport und Triathlon. Vergleiche Spezialgebiete, Sprachen und Qualifikationen und finde den Coach, der zu deinen Zielen passt.",
-      "breadcrumb": "Coach finden"
+      "collectionName": "Coach oder Experten für Laufen, Radsport oder Triathlon finden — augo",
+      "collectionDescription": "Über 60 geprüfte Coaches für Laufen, Radsport und Triathlon, dazu Sportphysios, Ernährungsberater und Mentalcoaches, die nur mit Ausdauersportlern arbeiten. Vergleiche Spezialgebiete, Sprachen und Qualifikationen und lass dich kostenlos matchen.",
+      "breadcrumb": "Experten finden"
     },
     "directory": {
-      "h1": "Finde deinen Ausdauercoach.",
-      "subhead": "Coaches fürs Laufen, Radsport und Triathlon, die Coaching auf Elite-Niveau liefern & eine starke Coach-Athlet-Beziehung in den Mittelpunkt stellen",
-      "ctaAthlete": "Finde deinen Coach",
-      "ctaCoach": "Ich bin Coach"
+      "h1": "Finde deinen Laufcoach, Sportphysio, Triathloncoach, Ernährungscoach, Radcoach oder Mentalcoach.",
+      "h1Seo": "Ausdauercoach",
+      "h1Before": "Finde deinen",
+      "roles": ["Laufcoach", "Sportphysio", "Triathloncoach", "Ernährungscoach", "Radcoach", "Mentalcoach"],
+      "h1After": ".",
+      "subhead": "Coaches für Laufen, Radsport und Triathlon, Sportphysios, Ernährungsberater und Mentalcoaches, die Ausdauersport kennen.",
+      "ctaAthlete": "Finde deinen Experten",
+      "ctaCoach": "Ich bin Experte"
+    },
+    "experts": {
+      "heading": "Physios, Ernährungsberater und Mentalcoaches für Ausdauersportler",
+      "body": "Sportphysios, Ernährungsberater, Mentalcoaches und Athletiktrainer, die mit Läufern, Radsportlern und Triathleten arbeiten."
     },
     "standard": {
       "badge": "Der augo-Standard",
@@ -241,7 +249,7 @@
         },
         {
           "label": "Handwerk",
-          "statement": "Sie coachen wenige — und dafür tief."
+          "statement": "Sie arbeiten mit wenigen Athleten — und dafür tief."
         },
         {
           "label": "Emotionale Intelligenz",
@@ -258,7 +266,7 @@
       ]
     },
     "faq": {
-      "title": "Den richtigen Coach finden — Fragen, beantwortet.",
+      "title": "Den richtigen Experten finden — Fragen, beantwortet.",
       "items": [
         {
           "question": "Wie finde ich online den richtigen Ausdauercoach?",
@@ -283,6 +291,14 @@
         {
           "question": "Wie matcht mich augo mit einem Coach?",
           "answer": "Erzähl augo von deiner Sportart, deinen Zielen, deiner Erfahrung, deinem Zeitplan und dem, was dir bei einem Coach am wichtigsten ist. augo durchsucht das Roster nach Disziplin, Spezialgebiet, Ort und Sprache, zeigt dir die besten Matches und stellt dich per E-Mail vor, sodass ihr direkt loslegen könnt."
+        },
+        {
+          "question": "Finde ich bei augo auch Sportphysios, Ernährungsberater oder Mentalcoaches für Laufen, Radsport oder Triathlon?",
+          "answer": "Ja. Neben den Coaches listet augo über 20 Experten, die mit Ausdauersportlern arbeiten: Sportphysiotherapeuten für Verletzungsprävention und Reha, Sporternährungsberater für den Alltag und die Verpflegung am Renntag, Mentalcoaches für Selbstvertrauen und Wettkampfnerven sowie Athletiktrainer. Filtere das Verzeichnis nach Leistung oder suche in einfacher Sprache, zum Beispiel 'ein Physio für einen Läufer mit Knieschmerzen'."
+        },
+        {
+          "question": "Listet augo auch andere Coaches, etwa Life-, Business- oder Fitness-Coaches?",
+          "answer": "Nein. augo ist nur für Ausdauersport: Coaches für Laufen, Radsport und Triathlon sowie die Physios, Ernährungsberater und Mentalcoaches, die Läufer, Radsportler und Triathleten begleiten. Jeder Experte im Verzeichnis arbeitet mit Ausdauersportlern."
         }
       ]
     }
@@ -306,7 +322,7 @@
       "switching": "Wechsel zu augo",
       "coachCourse": "Kostenloser Coaching-Kurs",
       "mcp": "Claude, ChatGPT oder Gemini verbinden",
-      "findAMatch": "Coach finden",
+      "findAMatch": "Experten finden",
       "blog": "Blog",
       "racingTeam": "Racing Team",
       "manifesto": "Wofür wir stehen",

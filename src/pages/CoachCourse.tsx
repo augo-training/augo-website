@@ -3,7 +3,7 @@ import SEOHead from '../seo/SEOHead'
 import { CoachCourseJsonLd, OrganizationJsonLd } from '../seo/JsonLd'
 import CoachCourseHeader from '../components/coachCourse/CoachCourseHeader'
 import CoachCourseOptInForm from '../components/coachCourse/CoachCourseOptInForm'
-import RotatingSport from '../components/coachCourse/RotatingSport'
+import RotatingWord from '../components/RotatingWord'
 import CoachCourseAdvisors from '../components/coachCourse/CoachCourseAdvisors'
 import {
     COPY,
@@ -73,7 +73,7 @@ export default function CoachCourse() {
                                     Coach", the longest, still fits one line. */}
                                 <span className="block">{COPY.titleParts.before}</span>{' '}
                                 <span className="block whitespace-nowrap">
-                                    <RotatingSport /> {COPY.titleParts.coach}
+                                    <RotatingWord words={COPY.titleParts.words} /> {COPY.titleParts.coach}
                                 </span>{' '}
                                 <span className="block">{COPY.titleParts.after}</span>
                             </span>

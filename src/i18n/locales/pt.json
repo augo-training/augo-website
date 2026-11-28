@@ -2,7 +2,7 @@
   "nav": {
     "forCoaches": "Para Coaches",
     "forAthletes": "Para Atletas",
-    "findAMatch": "Encontrar coach",
+    "findAMatch": "Encontrar especialista",
     "features": "Funcionalidades",
     "team": "Equipe",
     "pricing": "Preços",
@@ -221,15 +221,23 @@
     "cookiesMessage": "Este formulário usa cookies do Typeform. Por favor, aceite cookies para carregar o formulário.",
     "acceptCookies": "Aceitar Cookies",
     "seo": {
-      "collectionName": "Treinador Online de Corrida, Ciclismo ou Triatlo — augo",
-      "collectionDescription": "Mais de 60 treinadores online verificados de corrida, ciclismo e triatlo. Compare especialidades, idiomas e credenciais e encontre o treinador certo para os seus objetivos.",
-      "breadcrumb": "Encontrar coach"
+      "collectionName": "Treinador ou Especialista de Corrida, Ciclismo ou Triatlo — augo",
+      "collectionDescription": "Mais de 60 treinadores verificados de corrida, ciclismo e triatlo, além de fisioterapeutas esportivos, nutricionistas e coaches mentais que trabalham só com atletas de endurance. Compare especialidades, idiomas e credenciais e receba indicações de graça.",
+      "breadcrumb": "Encontrar especialista"
     },
     "directory": {
-      "h1": "Encontre o coach perfeito para você.",
-      "subhead": "Treinadores de corrida, ciclismo e triatlo que entregam coaching de elite & priorizam uma relação forte entre treinador e atleta",
-      "ctaAthlete": "Encontre seu treinador",
-      "ctaCoach": "Sou treinador"
+      "h1": "Encontre seu coach de corrida, fisioterapeuta, coach de triatlo, nutricionista, coach de ciclismo ou coach mental.",
+      "h1Seo": "coach de endurance",
+      "h1Before": "Encontre seu",
+      "roles": ["coach de corrida", "fisioterapeuta", "coach de triatlo", "nutricionista", "coach de ciclismo", "coach mental"],
+      "h1After": ".",
+      "subhead": "Treinadores de corrida, ciclismo e triatlo, fisioterapeutas esportivos, nutricionistas e coaches mentais que conhecem os esportes de endurance.",
+      "ctaAthlete": "Encontre seu especialista",
+      "ctaCoach": "Sou especialista"
+    },
+    "experts": {
+      "heading": "Fisioterapeutas, nutricionistas e coaches mentais para atletas de endurance",
+      "body": "Fisioterapeutas esportivos, nutricionistas, coaches mentais e preparadores físicos que trabalham com corredores, ciclistas e triatletas."
     },
     "standard": {
       "badge": "O Padrão augo",
@@ -241,7 +249,7 @@
         },
         {
           "label": "Excelência",
-          "statement": "Treinam poucos, e treinam com profundidade."
+          "statement": "Trabalham com poucos atletas, e com profundidade."
         },
         {
           "label": "Inteligência emocional",
@@ -258,7 +266,7 @@
       ]
     },
     "faq": {
-      "title": "Suas perguntas respondidas",
+      "title": "Encontrar seu especialista — perguntas respondidas",
       "items": [
         {
           "question": "Como encontro o treinador de endurance certo online?",
@@ -283,6 +291,14 @@
         {
           "question": "Como a augo me conecta com um treinador?",
           "answer": "Conte à augo sobre seu esporte, objetivos, experiência, rotina e o que é mais importante para você em um treinador. A augo pesquisa o roster por disciplina, especialidade, localização e idioma, mostra os melhores matches e apresenta vocês por e-mail para começarem dali."
+        },
+        {
+          "question": "Posso encontrar um fisioterapeuta esportivo, nutricionista ou coach mental para corrida, ciclismo ou triatlo?",
+          "answer": "Sim. Além dos treinadores, a augo lista mais de 20 especialistas que trabalham com atletas de endurance: fisioterapeutas esportivos para prevenção de lesões e reabilitação, nutricionistas esportivos para a alimentação do dia a dia e a do dia da prova, coaches mentais para confiança e nervosismo antes da prova, e preparadores físicos. Filtre o diretório por serviço ou pesquise em linguagem natural, por exemplo 'um fisioterapeuta para um corredor com dor no joelho'."
+        },
+        {
+          "question": "A augo lista outros tipos de coach, como life, business ou fitness coaches?",
+          "answer": "Não. A augo é só para esportes de endurance: treinadores de corrida, ciclismo e triatlo, e os fisioterapeutas, nutricionistas e coaches mentais que acompanham corredores, ciclistas e triatletas. Todos os especialistas do diretório trabalham com atletas de endurance."
         }
       ]
     }
@@ -306,7 +322,7 @@
       "switching": "Mudar para a augo",
       "coachCourse": "Curso gratuito para treinadores",
       "mcp": "Conectar Claude, ChatGPT ou Gemini",
-      "findAMatch": "Encontrar coach",
+      "findAMatch": "Encontrar especialista",
       "blog": "Blog",
       "racingTeam": "Racing Team",
       "manifesto": "O que defendemos",

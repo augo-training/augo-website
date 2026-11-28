@@ -28,6 +28,15 @@ export const EXPERT_SERVICE_LABEL: Record<ExpertService, string> = {
     'strength-conditioning': 'Strength & conditioning',
 }
 
+/** The person, not the service, for JSON-LD jobTitle ("Physiotherapist for
+ *  Endurance Athletes"), so answer engines read them as endurance specialists. */
+export const EXPERT_ROLE_LABEL: Record<ExpertService, string> = {
+    'mental-coaching': 'Mental Coach',
+    nutrition: 'Sports Nutritionist',
+    physiotherapy: 'Physiotherapist',
+    'strength-conditioning': 'Strength & Conditioning Coach',
+}
+
 export const COMMUNICATION_LABEL: Record<CommunicationStyle, string> = {
     'always-on': 'Available 24/7',
     weekly: 'Weekly check-ins',

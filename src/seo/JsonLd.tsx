@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async'
 import { useTranslation } from 'react-i18next'
 import { coaches, hasPortrait } from '../data/coaches'
 import type { Coach } from '../data/coaches/types'
-import { EXPERT_SERVICE_LABEL, GENDER_LABEL } from '../data/coaches/types'
+import { EXPERT_ROLE_LABEL, EXPERT_SERVICE_LABEL, GENDER_LABEL } from '../data/coaches/types'
 import { BASE_URL } from './seoConstants'
 import { FOUNDERS } from '../data/team'
 import { getCanonicalUrl } from './seoConfig'
@@ -448,7 +448,9 @@ function coachPersonSchema(coach: Coach, lang: string = 'en') {
   return {
     '@type': 'Person',
     name: coach.name,
-    jobTitle: disciplineLabel ? `${disciplineLabel} Coach` : expertLabels.join(' & '),
+    jobTitle: disciplineLabel
+      ? `${disciplineLabel} Coach`
+      : `${(coach.expertServices ?? []).map((s) => EXPERT_ROLE_LABEL[s]).join(' & ')} for Endurance Athletes`,
     ...(coach.gender ? { gender: GENDER_LABEL[coach.gender] } : {}),
     description: coach.bio.short,
     url: coachUrl(coach, lang),
@@ -500,6 +502,13 @@ export function FindJsonLd() {
     description: t('find.seo.collectionDescription'),
     url: langUrl(lang, '/find'),
     isPartOf: { '@type': 'WebSite', name: 'augo', url: BASE_URL },
+    // The directory is endurance-only: coaches plus the physios, nutritionists
+    // and mental coaches who work with endurance athletes, not coaching at large.
+    about: ['Running', 'Cycling', 'Triathlon'].map((name) => ({ '@type': 'Thing', name })),
+    audience: {
+      '@type': 'PeopleAudience',
+      audienceType: 'Endurance athletes: runners, cyclists and triathletes',
+    },
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: coaches.length,
