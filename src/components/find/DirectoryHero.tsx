@@ -1,6 +1,7 @@
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { trackCtaClicked } from '../../utils/analytics'
+import RotatingWord from '../RotatingWord'
 import { matchingFormUrl, type MatchingFormSource } from './matchingForm'
 
 function trackForm(source: MatchingFormSource, ctaText: string) {
@@ -54,11 +55,25 @@ export default function DirectoryHero() {
 
             {/* Centered content */}
             <div className="relative z-10 max-w-[820px] mx-auto flex flex-col items-center text-center gap-6 sm:gap-7">
+                {/* The role rotates (coach, physio, nutritionist...) on its own
+                    line, so the heading keeps one shape on every screen.
+                    Visitors start on "running coach"; the prerendered h1 that
+                    search engines read says "Find your endurance coach." The
+                    aria-label reads the full list once. */}
                 <h1
                     id="directory-hero-title"
-                    className="font-satoshi font-bold text-[44px] sm:text-[64px] lg:text-[80px] leading-[100%] tracking-[-0.03em] text-white"
+                    aria-label={t('find.directory.h1')}
+                    className="font-satoshi font-bold text-[clamp(32px,9.6vw,44px)] sm:text-[64px] lg:text-[80px] leading-[100%] tracking-[-0.03em] text-white"
                 >
-                    {t('find.directory.h1')}
+                    {t('find.directory.h1Before')}{' '}
+                    <br />
+                    <span className="whitespace-nowrap">
+                        <RotatingWord
+                            words={t('find.directory.roles', { returnObjects: true }) as string[]}
+                            seoWord={t('find.directory.h1Seo')}
+                        />
+                        {t('find.directory.h1After')}
+                    </span>
                 </h1>
 
                 <p className="font-satoshi text-[17px] sm:text-[20px] leading-[150%] text-white/75 max-w-[560px]">

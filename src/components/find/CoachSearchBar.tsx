@@ -7,8 +7,8 @@ const PLACEHOLDER_QUERIES = [
     'Marathon coach who is also a parent',
     'Cycling coach in Zurich who speaks German',
     'Triathlon coach for my first IRONMAN',
-    'Calm coach for a returning runner',
-    'Gravel coach for time-crunched riders',
+    'Sports nutritionist for marathon fuelling',
+    'Physio for a runner with knee pain',
     'Triathlon coach who speaks Portuguese',
 ]
 

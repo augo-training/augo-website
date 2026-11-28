@@ -1,40 +1,58 @@
-import { useEffect, useRef } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 import { gsap } from 'gsap'
-import { COPY } from './constants'
 
-const WORDS = COPY.titleParts.words
-/** Seconds before the first swap, so "Endurance" is what a visitor reads first. */
+/** Seconds before the first swap, so the first word is what a visitor reads first. */
 const FIRST_DELAY = 2.5
 /** Seconds each word holds between swaps. */
 const HOLD = 2
 const FADE = 0.35
 
 /**
- * The sport in the course headline: "Endurance", then Running, Cycling,
- * Triathlon and back. Same fade-and-slide as the rotating word in Hero.tsx, but
- * the slot also resizes to each word, so "Coach" always sits right after it.
+ * A word in an h1 that rotates through `words` and back, e.g. the sport in the
+ * course headline ("Endurance", Running, Cycling, Triathlon) or the role in the
+ * /find hero. Same fade-and-slide as the rotating word in Hero.tsx, but the
+ * slot also resizes to each word, so the text after it always sits right next
+ * to it.
  *
- * The markup only ever contains "Endurance": the other words are written into
+ * The markup only ever contains the first word: the others are written into
  * the span by the timeline, and widths are measured with a throwaway element
  * that is removed straight after. So the prerendered h1, which is what search
- * and answer engines read, is the plain "Endurance" headline. The prerenderer
+ * and answer engines read, is the plain first-word headline. The prerenderer
  * sets __PRERENDER__, and there the rotation never starts, so the snapshot
  * cannot catch a different word. Nor does it run under reduced motion.
+ *
+ * `seoWord`, when given, is what the markup holds instead of the first word:
+ * the prerendered h1 (and so search engines) read it, but visitors never do,
+ * because it is swapped for the first word before the browser paints. The
+ * /find hero uses it to keep "endurance coach" in its indexed h1 while the
+ * visible rotation starts at "running coach".
  *
  * The page puts the full headline in the h1's aria-label, so screen readers
  * hear it once rather than a word that keeps changing.
  */
-export default function RotatingSport() {
+export default function RotatingWord({ words, seoWord }: { words: readonly string[]; seoWord?: string }) {
     const slotRef = useRef<HTMLSpanElement>(null)
     const wordRef = useRef<HTMLSpanElement>(null)
+    // Callers may pass a fresh array each render (e.g. from i18n), so the
+    // effect restarts only when the words themselves change.
+    const key = words.join('\n')
+    const initial = seoWord ?? words[0]
 
-    useEffect(() => {
+    // A layout effect, so the seoWord swap and the first measurement happen
+    // before paint and nobody sees the word change on load.
+    useLayoutEffect(() => {
+        const list = key.split('\n')
         const slot = slotRef.current
         const word = wordRef.current
         if (!slot || !word) return
         const heading = slot.closest('h1')
         if (window.__PRERENDER__) return
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+        word.textContent = list[0]
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            return () => {
+                word.textContent = initial
+            }
+        }
 
         let index = 0
         let widths: number[] = []
@@ -45,7 +63,7 @@ export default function RotatingSport() {
             const probe = document.createElement('span')
             probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap;left:0;top:0'
             slot.appendChild(probe)
-            widths = WORDS.map((w) => {
+            widths = list.map((w) => {
                 probe.textContent = w
                 return probe.getBoundingClientRect().width
             })
@@ -59,7 +77,7 @@ export default function RotatingSport() {
                 heading.style.minHeight = ''
                 const shown = word.textContent
                 let tallest = 0
-                WORDS.forEach((w, i) => {
+                list.forEach((w, i) => {
                     word.textContent = w
                     slot.style.width = `${widths[i]}px`
                     tallest = Math.max(tallest, heading.getBoundingClientRect().height)
@@ -74,7 +92,7 @@ export default function RotatingSport() {
         let pending: gsap.core.Tween | null = null
 
         const swap = () => {
-            const next = (index + 1) % WORDS.length
+            const next = (index + 1) % list.length
             timeline = gsap
                 .timeline({
                     onComplete: () => {
@@ -84,7 +102,7 @@ export default function RotatingSport() {
                 .to(word, { opacity: 0, y: -10, duration: FADE, ease: 'power2.inOut' })
                 .add(() => {
                     index = next
-                    word.textContent = WORDS[next]
+                    word.textContent = list[next]
                 })
                 .set(word, { y: 10 })
                 .to(slot, { width: () => widths[next], duration: FADE, ease: 'power2.inOut' })
@@ -105,14 +123,14 @@ export default function RotatingSport() {
             gsap.set(slot, { clearProps: 'width' })
             if (heading) heading.style.minHeight = ''
             gsap.set(word, { clearProps: 'opacity,transform' })
-            word.textContent = WORDS[0]
+            word.textContent = initial
         }
-    }, [])
+    }, [key, initial])
 
     return (
         <span ref={slotRef} className="relative inline-block whitespace-nowrap">
             <span ref={wordRef} className="inline-block">
-                {WORDS[0]}
+                {initial}
             </span>
         </span>
     )

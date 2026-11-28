@@ -72,7 +72,7 @@ export const ADVISOR_LINKS: Record<'marco' | 'gordon' | 'reto', string[]> = {
 export const COPY = {
     title: 'Become an Irreplaceable Endurance Coach in 5 Days',
     /** The same headline, split around the sport that rotates in it (see
-     *  RotatingSport). `title` above stays the plain string: it is what the h1's
+     *  RotatingWord). `title` above stays the plain string: it is what the h1's
      *  aria-label, seoConfig and the Course schema use. The first word must stay
      *  "Endurance", since that is what the prerendered page shows. */
     titleParts: {
