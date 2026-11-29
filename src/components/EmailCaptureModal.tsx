@@ -6,6 +6,14 @@ import { subscribeToMailerLite } from '../utils/mailerlite'
 /** Matches the cut Make applies before storing the note. */
 const NOTE_MAX_LENGTH = 1000
 
+/**
+ * Stored with every newsletter consent as proof of what the visitor agreed to.
+ * Bump it (to the date) whenever `emailCapture.newsletterLabel` changes in any language.
+ */
+const NEWSLETTER_CONSENT_VERSION = '2026-11-29'
+
+const PRIVACY_POLICY_URL = 'https://webapp.augotraining.com/privacy'
+
 interface EmailCaptureModalProps {
     isOpen: boolean
     onClose: () => void
@@ -50,6 +58,8 @@ export default function EmailCaptureModal({
     const [firstName, setFirstName] = useState('')
     const [email, setEmail] = useState('')
     const [note, setNote] = useState('')
+    // Unticked by default: a pre-ticked box is not valid consent under GDPR.
+    const [newsletterOptIn, setNewsletterOptIn] = useState(false)
     const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
     const [errorKey, setErrorKey] = useState<'nameError' | 'error'>('error')
     const inputRef = useRef<HTMLInputElement>(null)
@@ -98,6 +108,7 @@ export default function EmailCaptureModal({
 
         setStatus('loading')
 
+        const page = normalizePage(window.location.pathname)
         await subscribeToMailerLite({
             email,
             name,
@@ -105,10 +116,19 @@ export default function EmailCaptureModal({
             groupId,
             fields: { ...fields, visitor_type: visitorType },
             ctaText,
+            newsletter: newsletterOptIn,
+            consentVersion: NEWSLETTER_CONSENT_VERSION,
+            page,
         })
-        const page = normalizePage(window.location.pathname)
         void identifyEmailCapture({ email, first_name: name, source: ctaText, page })
-        void trackEmailCaptureSubmitted({ email, cta_text: ctaText, visitor_type: visitorType, page, placement })
+        void trackEmailCaptureSubmitted({
+            email,
+            cta_text: ctaText,
+            visitor_type: visitorType,
+            page,
+            placement,
+            newsletter_opt_in: newsletterOptIn,
+        })
 
         if (onSuccess) {
             onClose()
@@ -209,6 +229,32 @@ export default function EmailCaptureModal({
                             disabled={status === 'loading'}
                         />
                     )}
+                    <label className="flex items-start gap-3 py-1 cursor-pointer select-none">
+                        <input
+                            type="checkbox"
+                            checked={newsletterOptIn}
+                            onChange={(e) => setNewsletterOptIn(e.target.checked)}
+                            disabled={status === 'loading'}
+                            className="peer sr-only"
+                        />
+                        <span
+                            aria-hidden="true"
+                            className="mt-[2px] flex h-4 w-4 shrink-0 items-center justify-center rounded border transition-colors duration-150 peer-focus-visible:ring-1 peer-focus-visible:ring-[#FF5514]"
+                            style={{
+                                backgroundColor: newsletterOptIn ? '#FF5514' : '#151515',
+                                borderColor: newsletterOptIn ? '#FF5514' : '#333',
+                            }}
+                        >
+                            {newsletterOptIn && (
+                                <svg viewBox="0 0 12 12" className="h-3 w-3" fill="none" stroke="#FFFFFF" strokeWidth="2">
+                                    <path d="M2.5 6.5l2.5 2.5 4.5-5" strokeLinecap="round" strokeLinejoin="round" />
+                                </svg>
+                            )}
+                        </span>
+                        <span className="font-satoshi text-[13px] leading-[150%] text-[#969EA7]">
+                            {t('emailCapture.newsletterLabel')}
+                        </span>
+                    </label>
                     {status === 'error' && (
                         <p className="font-satoshi text-[13px] text-red-400">
                             {t(`emailCapture.${errorKey}`)}
@@ -222,6 +268,17 @@ export default function EmailCaptureModal({
                     >
                         {status === 'loading' ? '...' : (submitLabel ?? t('emailCapture.cta'))}
                     </button>
+                    <p className="font-satoshi text-[12px] leading-[150%] text-[#969EA7]">
+                        {t('emailCapture.privacyNotice')}{' '}
+                        <a
+                            href={PRIVACY_POLICY_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-white underline underline-offset-2"
+                        >
+                            {t('emailCapture.privacyLink')}
+                        </a>
+                    </p>
                 </form>
 
             </div>

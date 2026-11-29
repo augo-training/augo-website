@@ -12,8 +12,20 @@ interface SubscribeArgs {
     note?: string
     groupId?: string
     fields?: Record<string, string | number | null>
-    /** Used only for analytics if the call fails. */
+    /**
+     * Used for analytics if the call fails, and sent as `source` alongside
+     * `consentVersion` so the newsletter consent log records which CTA it came from.
+     */
     ctaText?: string
+    /** The visitor ticked the newsletter box. Sent with `consentVersion` only. */
+    newsletter?: boolean
+    /**
+     * Version of the consent wording the visitor saw. Its presence marks a modal
+     * signup: Make routes those to Resend (opted in) or Attio (not), never MailerLite.
+     */
+    consentVersion?: string
+    /** Normalised page path, stored as where the consent was given. */
+    page?: string
 }
 
 /**
@@ -27,7 +39,11 @@ interface SubscribeArgs {
  * list anyone — so it is safe to expose in client code.
  *
  * Payload contract (see the "Website signup → MailerLite" Make scenario):
- *   { email: string, name?: string, note?: string, groupId?: string, fields?: Record<string, ...> }
+ *   { email: string, name?: string, note?: string, groupId?: string, fields?: Record<string, ...>,
+ *     newsletter?: boolean, consent_version?: string, page?: string, source?: string }
+ *
+ * The last four are sent only by the email capture modal (when `consentVersion`
+ * is passed). Forms that don't pass it keep going to MailerLite as before.
  *
  * Returns true if the webhook accepted the request (2xx), false otherwise. The
  * caller usually doesn't need the result — analytics + console capture failures.
@@ -39,6 +55,9 @@ export async function subscribeToMailerLite({
     groupId,
     fields,
     ctaText = 'unknown',
+    newsletter,
+    consentVersion,
+    page,
 }: SubscribeArgs): Promise<boolean> {
     const webhookUrl = import.meta.env.VITE_SIGNUP_WEBHOOK_URL
     const effectiveGroupId = groupId ?? import.meta.env.VITE_MAILERLITE_GROUP_ID
@@ -49,6 +68,13 @@ export async function subscribeToMailerLite({
     if (note) body.note = note
     if (effectiveGroupId) body.groupId = effectiveGroupId
     if (fields && Object.keys(fields).length > 0) body.fields = fields
+    // Top level, never in `fields`, so none of it can reach MailerLite.
+    if (consentVersion) {
+        body.newsletter = newsletter === true
+        body.consent_version = consentVersion
+        body.source = ctaText
+        if (page) body.page = page
+    }
 
     try {
         const response = await fetch(webhookUrl, {

@@ -245,6 +245,8 @@ interface EmailCaptureSubmittedProps {
     coaching_status?: string
     /** Which form on the page was used, when a page repeats its opt-in. */
     placement?: string
+    /** Whether the visitor ticked the newsletter box (modal only). */
+    newsletter_opt_in?: boolean
 }
 
 /** Event name kept for continuity with existing reports; it covers every email

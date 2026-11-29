@@ -515,7 +515,10 @@
     "ctaContact": "Continuar para fale conosco",
     "skip": "Pular, me leve direto lá",
     "nameError": "Por favor, digite seu nome.",
-    "error": "Algo deu errado. Por favor, tente novamente."
+    "error": "Algo deu errado. Por favor, tente novamente.",
+    "newsletterLabel": "Quero receber novidades da augo por email. Cancele quando quiser.",
+    "privacyNotice": "Usamos seu email apenas para o que você pediu aqui.",
+    "privacyLink": "Política de privacidade"
   },
   "floatingButton": {
     "label": "Saiba mais"
