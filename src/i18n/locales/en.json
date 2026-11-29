@@ -515,7 +515,10 @@
     "ctaContact": "Continue to contact us",
     "skip": "Skip, take me straight there",
     "nameError": "Please enter your first name.",
-    "error": "Something went wrong. Please try again."
+    "error": "Something went wrong. Please try again.",
+    "newsletterLabel": "Send me augo's newsletter by email. Unsubscribe anytime.",
+    "privacyNotice": "We use your email for what you asked for here.",
+    "privacyLink": "Privacy policy"
   },
   "floatingButton": {
     "label": "Learn more"
