@@ -133,6 +133,10 @@
     {
       "question": "Can I copy a whole week at once?",
       "answer": "Yes. Hover the week row, click the ⋮ that appears on its left and choose Copy week. Paste it from the ⋮ menu of the week you want to fill."
+    },
+    {
+      "question": "Do pasted rides reach my athlete's Rouvy?",
+      "answer": "Yes. A pasted workout is a planned workout like any other. augo integrates natively with Rouvy, so pasted rides appear in the athlete's Rouvy calendar automatically if they have connected Rouvy, and workouts reach Garmin, Coros, Wahoo and Suunto the same way."
     }
   ],
   "related": [

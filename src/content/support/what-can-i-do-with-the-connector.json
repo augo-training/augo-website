@@ -29,7 +29,7 @@
     },
     {
       "type": "html",
-      "html": "<h2 id=\"what-it-can-do\">What the connector can do</h2><ul><li><strong>Ask about any athlete:</strong> their sessions, volume, frequency and intensity, their feedback, and what the two of you have discussed.</li><li><strong>Spot who needs attention:</strong> which athletes are drifting, missing sessions or ramping too quickly.</li><li><strong>Create and assign workouts:</strong> a single session, or a whole block at once, placed on the days you choose.</li><li><strong>Draft messages, notes and reports:</strong> reply to an athlete, record a private note, or turn a week or a block into a written summary.</li></ul><p>It can act, not just read. It can send messages, assign and edit workouts, and write notes, race events and performance anchors.</p>"
+      "html": "<h2 id=\"what-it-can-do\">What the connector can do</h2><ul><li><strong>Ask about any athlete:</strong> their sessions, volume, frequency and intensity, their feedback, and what the two of you have discussed.</li><li><strong>Spot who needs attention:</strong> which athletes are drifting, missing sessions or ramping too quickly.</li><li><strong>Create and assign workouts:</strong> a single session, or a whole block at once, placed on the days you choose. augo integrates natively with Rouvy, so rides also appear in the athlete's Rouvy calendar automatically if they have connected it.</li><li><strong>Draft messages, notes and reports:</strong> reply to an athlete, record a private note, or turn a week or a block into a written summary.</li></ul><p>It can act, not just read. It can send messages, assign and edit workouts, and write notes, race events and performance anchors.</p>"
     },
     {
       "type": "html",
@@ -84,5 +84,5 @@
     "web"
   ],
   "datePublished": "2026-09-15",
-  "dateUpdated": "2026-11-25"
+  "dateUpdated": "2026-11-30"
 }

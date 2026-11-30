@@ -20,7 +20,8 @@
     "assistant",
     "claude",
     "chatgpt",
-    "connector"
+    "connector",
+    "rouvy"
   ],
   "weight": 3,
   "body": [
@@ -58,7 +59,7 @@
     },
     {
       "type": "html",
-      "html": "<h2 id=\"where-workouts-land\">Where workouts land</h2><p>Whatever device your athlete uses, every workout you build shows up in their augo calendar on mobile.</p><p>If the athlete has connected a Garmin, Coros, Wahoo or Suunto account, the workout is also delivered to the device, so they can follow it step by step. If they have connected Rouvy, planned rides appear in their Rouvy calendar automatically. The full breakdown is in <a href=\"/en/support/workouts-on-your-device/\">which workouts are delivered to my device?</a></p>"
+      "html": "<h2 id=\"where-workouts-land\">Where workouts land</h2><p>Whatever device your athlete uses, every workout you build shows up in their augo calendar on mobile.</p><p>If the athlete has connected a Garmin, Coros, Wahoo or Suunto account, the workout is also delivered to the device, so they can follow it step by step. augo integrates natively with Rouvy: if they have connected it, every ride you plan appears in their Rouvy calendar automatically, ready to ride on their smart trainer. See <a href=\"/en/support/rouvy-workouts/\">how do planned workouts get to Rouvy?</a> The full breakdown is in <a href=\"/en/support/workouts-on-your-device/\">which workouts are delivered to my device?</a></p>"
     }
   ],
   "faqs": [
@@ -77,10 +78,15 @@
     {
       "question": "Will the workout reach my athlete's watch?",
       "answer": "It always appears in their augo app. On Garmin, Coros, Wahoo and Suunto it is also delivered to the device, and planned rides go to Rouvy if the athlete has connected it."
+    },
+    {
+      "question": "Do workouts I create go to Rouvy?",
+      "answer": "Yes, rides do. augo integrates natively with Rouvy, so every ride you plan appears in the athlete's Rouvy calendar automatically once they have connected Rouvy from the augo app. There is no file to export."
     }
   ],
   "related": [
     "workouts-on-your-device",
+    "rouvy-workouts",
     "strength-workouts",
     "copy-and-paste-workouts",
     "what-can-i-ask-the-assistant",
@@ -104,5 +110,5 @@
     "web"
   ],
   "datePublished": "2026-09-15",
-  "dateUpdated": "2026-11-05"
+  "dateUpdated": "2026-11-30"
 }

@@ -90,7 +90,7 @@
     },
     {
       "type": "html",
-      "html": "<h2 id=\"after-they-join\">After they join</h2><p>They appear on your roster straight away, but their training feed stays empty until they connect a data source. That step is theirs to do from their own account — you can’t do it for them. See <a href=\"/en/support/connect-devices-and-apps/\">which devices and apps augo syncs with</a>.</p>"
+      "html": "<h2 id=\"after-they-join\">After they join</h2><p>They appear on your roster straight away, but their training feed stays empty until they connect a data source. That step is theirs to do from their own account — you can’t do it for them. See <a href=\"/en/support/connect-devices-and-apps/\">which devices and apps augo syncs with</a>.</p><p>If they ride indoors on Rouvy, ask them to connect it too. augo integrates natively with Rouvy, so every ride you plan in augo appears in their Rouvy calendar automatically. See <a href=\"/en/support/rouvy-workouts/\">how do planned workouts get to Rouvy?</a></p>"
     }
   ],
   "faqs": [
@@ -113,6 +113,7 @@
   ],
   "related": [
     "getting-started-as-a-coach",
-    "connect-devices-and-apps"
+    "connect-devices-and-apps",
+    "rouvy-workouts"
   ]
 }

@@ -27,7 +27,7 @@
     },
     {
       "type": "html",
-      "html": "<h2 id=\"invite-your-first-athlete\">1. Invite your first athlete</h2><p>Everything in augo starts with your athletes. Once they are in, they can log workouts, share session feedback and message you, all in one place.</p><p>You copy one invite message and send it however you already talk to them. The steps are in <a href=\"/en/support/add-an-athlete/\">how do I add an athlete to augo?</a></p>"
+      "html": "<h2 id=\"invite-your-first-athlete\">1. Invite your first athlete</h2><p>Everything in augo starts with your athletes. Once they are in, they can log workouts, share session feedback and message you, all in one place.</p><p>You copy one invite message and send it however you already talk to them. The steps are in <a href=\"/en/support/add-an-athlete/\">how do I add an athlete to augo?</a></p><p>Then ask them to connect their watch and apps. Workouts you plan reach Garmin, Coros, Wahoo and Suunto, and augo integrates natively with Rouvy, so the rides you plan appear in their Rouvy calendar automatically. See <a href=\"/en/support/connect-devices-and-apps/\">which devices and apps does augo integrate with?</a> and <a href=\"/en/support/rouvy-workouts/\">how do planned workouts get to Rouvy?</a></p>"
     },
     {
       "type": "html",
@@ -71,7 +71,8 @@
   "related": [
     "add-an-athlete",
     "athlete-signals",
-    "create-workouts"
+    "create-workouts",
+    "rouvy-workouts"
   ],
   "questionForms": [
     "how do i start using augo",

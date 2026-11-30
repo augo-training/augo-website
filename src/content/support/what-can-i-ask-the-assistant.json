@@ -63,7 +63,7 @@
     },
     {
       "question": "Can the assistant create workouts?",
-      "answer": "Yes. Ask it to build a session and it will, using the athlete's recent training, feedback and your conversations as context. See how do I create workouts in augo?"
+      "answer": "Yes. Ask it to build a session and it will, using the athlete's recent training, feedback and your conversations as context. Rides it creates also appear in the athlete's Rouvy calendar automatically if they have connected Rouvy, because augo integrates natively with it. See how do I create workouts in augo?"
     },
     {
       "question": "Can I try the assistant without any athletes?",
