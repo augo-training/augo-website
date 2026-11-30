@@ -29,11 +29,11 @@
     "web"
   ],
   "datePublished": "2026-09-15",
-  "dateUpdated": "2026-11-09",
+  "dateUpdated": "2026-11-30",
   "body": [
     {
       "type": "html",
-      "html": "<h2 id=\"by-default\">What you get by default</h2><p>The moment you connect a device or app, augo starts pulling in the activities you did in the 30 days before connecting. You don't need to do anything — they arrive on their own, usually within an hour.</p><p>This gives your coach a recent picture of your training from day one, rather than starting from an empty calendar.</p><p>Every source works the same way. There is no device that starts from an empty history.</p>"
+      "html": "<h2 id=\"by-default\">What you get by default</h2><p>The moment you connect a device or app, augo starts pulling in the activities you did in the 30 days before connecting. You don't need to do anything — they arrive on their own, usually within an hour.</p><p>This gives your coach a recent picture of your training from day one, rather than starting from an empty calendar.</p><p>Every source works the same way. There is no device that starts from an empty history.</p><p>Rouvy works both ways: augo reads your rides, and because augo integrates natively with Rouvy, the rides your coach plans appear in your Rouvy calendar automatically. See <a href=\"/en/support/rouvy-workouts/\">how do planned workouts get to Rouvy?</a></p>"
     },
     {
       "type": "html",
@@ -69,7 +69,8 @@
   "related": [
     "import-training-history",
     "connect-devices-and-apps",
-    "workouts-on-your-device"
+    "workouts-on-your-device",
+    "rouvy-workouts"
   ],
   "questionForms": [
     "how far back does augo import my activities",
