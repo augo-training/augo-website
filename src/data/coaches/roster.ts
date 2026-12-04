@@ -841,6 +841,7 @@ export const coaches: Coach[] = [
         tagline:
             'Backyard Ultra specialist — dedicated, passionate, and hard-working, making athletes smarter about their training.',
         isFoundingCoach: false,
+        isProCoach: true,
         status: 'accepting',
         disciplines: ['running'],
         specialties: ['Backyard Ultras', 'trail running', 'short distance to ultras', 'multi-day events'],
@@ -3080,7 +3081,6 @@ export const coaches: Coach[] = [
         gender: 'male',
         tagline: 'Trail, endurance and trekking coach in Belgium with 20+ years in Special Forces.',
         isFoundingCoach: false,
-        isProCoach: true,
         status: 'accepting',
         disciplines: ['running', 'cycling', 'triathlon'],
         expertServices: ['mental-coaching', 'strength-conditioning'],
