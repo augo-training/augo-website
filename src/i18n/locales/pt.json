@@ -134,6 +134,48 @@
     "headline1": "O que coaches",
     "headline2": "dizem sobre a augo"
   },
+  "teams": {
+    "tag": "PARA EQUIPES",
+    "panels": [
+      {
+        "headline": "Um espaço.\nSua equipe inteira.",
+        "body": "Seu negócio de coaching ganha um espaço próprio no augo, com seu nome e logo. Todos os coaches, atletas e treinos em um só lugar, com uma única cobrança.",
+        "tagline": "Chega de juntar várias contas separadas."
+      },
+      {
+        "headline": "Você decide\nquem treina quem.",
+        "body": "Atribua um ou mais coaches a cada atleta. Cada coach vê só os atletas atribuídos a ele, no app, no assistente e pelo conector. Cada coach atribuído tem seu próprio chat individual com o atleta.",
+        "tagline": "Compartilhe um atleta sem compartilhar tudo."
+      },
+      {
+        "headline": "Todos os especialistas\nque seu atleta precisa.",
+        "body": "Traga nutricionistas esportivos, coaches mentais, fisioterapeutas e treinadores de força para a sua equipe e atribua cada um aos atletas que precisam. Cada especialista tem seu próprio chat com o atleta. O treinador de força monta as sessões de academia no mesmo calendário das corridas e pedaladas. Especialistas entram como coaches, então não custam nada a mais.",
+        "tagline": "Cada atleta tem uma equipe inteira por trás, não só uma planilha."
+      },
+      {
+        "headline": "Sua metodologia,\nem uma biblioteca.",
+        "body": "Cada coach mantém sua biblioteca de treinos privada. A equipe também compartilha uma biblioteca que todos os coaches podem completar e editar.",
+        "tagline": "Coaches novos usam suas sessões desde o primeiro dia."
+      },
+      {
+        "headline": "Chats em grupo.\nSquads.",
+        "body": "Abra chats com qualquer combinação de coaches e atletas: um canal para seus coaches, um grupo de treino, todo mundo indo para a mesma prova. Agrupe atletas em squads, como todos que vão correr Chicago, e trabalhe com o squad inteiro de uma vez no assistente.",
+        "tagline": "Fale com a equipe toda, ou só com a parte certa dela."
+      },
+      {
+        "headline": "500 atletas?\nTudo configurado de uma vez.",
+        "body": "Conecte o augo ao Claude ou ao ChatGPT e atribua atletas aos coaches direto de uma planilha. Mantenha as atribuições sincronizadas com seu próprio sistema e crie chats em grupo do mesmo jeito.",
+        "tagline": "A mesma regra em todo lugar: coaches só veem os próprios atletas.",
+        "linkLabel": "Ver o conector"
+      },
+      {
+        "headline": "Coaches são grátis.\nUma cobrança.",
+        "body": "Você paga por atleta, não por coach. A cobrança fica com o dono da equipe, e um atleta com dois coaches conta uma vez só. A partir de 50 atletas, o preço por atleta cai conforme sua equipe cresce.",
+        "tagline": "Já usa o augo? A gente migra sua assinatura.",
+        "linkLabel": "50+ atletas? Fale com a gente sobre preços por volume"
+      }
+    ]
+  },
   "advisors": {
     "headline1": "Nossos",
     "headline2": "conselheiros",
@@ -1124,9 +1166,11 @@
     "guide": {
       "coachHeading": "Para coaches",
       "athleteHeading": "Para atletas",
+      "teamHeading": "Para equipes",
       "howItWorks": "Como funciona",
       "bookCall": "Agendar call de onboarding",
-      "learnMore": "Saiba mais no Suporte"
+      "learnMore": "Saiba mais no Suporte",
+      "talkToUs": "Fale com a gente sobre preços por volume"
     },
     "coach": {
       "items": [
@@ -1622,6 +1666,199 @@
         }
       ]
     },
+    "team": {
+      "items": [
+        {
+          "id": "t-workspace",
+          "category": "Equipe",
+          "title": "Um espaço para sua equipe inteira",
+          "summary": "Seu negócio de coaching em um só lugar, com seu nome e logo: todos os coaches, atletas e treinos em uma única cobrança.",
+          "lead": "Seu negócio de coaching ganha um espaço próprio no augo. Convide seus coaches, traga seus atletas e veja coaches, atletas e squads lado a lado. Chega de juntar várias contas separadas.",
+          "steps": [
+            "Crie sua equipe e adicione seu nome e logo.",
+            "Convide seus coaches por e-mail.",
+            "Traga seus atletas e atribua cada um a um coach."
+          ],
+          "specs": [
+            {
+              "label": "Papéis",
+              "value": "Dono e coaches"
+            },
+            {
+              "label": "Coaches",
+              "value": "Quantos você precisar"
+            },
+            {
+              "label": "Cobrança",
+              "value": "Uma só, com o dono"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-assign",
+          "category": "Equipe",
+          "title": "Você decide quem treina quem",
+          "summary": "Atribua um ou mais coaches a cada atleta. Cada coach vê só os atletas atribuídos a ele.",
+          "lead": "Atribua um ou mais coaches a cada atleta. Cada coach vê só os próprios atletas, no app, no assistente e pelo conector, e cada coach atribuído tem seu próprio chat individual com o atleta. Compartilhe um atleta sem compartilhar tudo.",
+          "steps": [
+            "Abra a lista de atletas da sua equipe.",
+            "Escolha um ou mais coaches para cada atleta.",
+            "Cada coach ganha seu próprio chat com o atleta."
+          ],
+          "specs": [
+            {
+              "label": "Coaches por atleta",
+              "value": "Um ou mais"
+            },
+            {
+              "label": "Cada coach vê",
+              "value": "Só os próprios atletas"
+            },
+            {
+              "label": "Vale para",
+              "value": "App, assistente e conector"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-experts",
+          "category": "Equipe",
+          "title": "Todos os especialistas que seu atleta precisa",
+          "summary": "Traga nutricionistas, coaches mentais, fisioterapeutas e treinadores de força para a equipe, sem custo extra.",
+          "lead": "Traga nutricionistas esportivos, coaches mentais, fisioterapeutas e treinadores de força para a sua equipe e atribua cada um aos atletas que precisam. Cada especialista tem seu próprio chat com o atleta, e o treinador de força monta as sessões de academia no mesmo calendário das corridas e pedaladas. Especialistas entram como coaches, então não custam nada a mais.",
+          "steps": [
+            "Convide o especialista para a equipe como coach.",
+            "Atribua ele aos atletas que precisam.",
+            "Ele conversa com o atleta e planeja no mesmo calendário."
+          ],
+          "specs": [
+            {
+              "label": "Especialistas",
+              "value": "Nutrição, mental, fisio, força"
+            },
+            {
+              "label": "Custo",
+              "value": "Grátis, como todo coach"
+            },
+            {
+              "label": "Chat",
+              "value": "Individual com cada atleta"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-library",
+          "category": "Equipe",
+          "title": "Sua metodologia, em uma biblioteca",
+          "summary": "Uma biblioteca da equipe que todos os coaches podem completar e editar, ao lado da biblioteca privada de cada um.",
+          "lead": "Cada coach mantém sua biblioteca de treinos privada. A equipe também compartilha uma biblioteca que todos os coaches podem completar e editar, então coaches novos usam suas sessões desde o primeiro dia.",
+          "steps": [
+            "Salve um treino na biblioteca da equipe.",
+            "Todos os coaches da equipe podem usar e editar.",
+            "Suas próprias sessões ficam na sua biblioteca privada."
+          ],
+          "specs": [
+            {
+              "label": "Bibliotecas",
+              "value": "Da equipe e privada"
+            },
+            {
+              "label": "Da equipe",
+              "value": "Todo coach pode editar"
+            },
+            {
+              "label": "Privada",
+              "value": "Só você"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-squads",
+          "category": "Equipe",
+          "title": "Chats em grupo e squads",
+          "summary": "Converse com qualquer combinação de coaches e atletas, e agrupe atletas em squads.",
+          "lead": "Abra chats com qualquer combinação de coaches e atletas: um canal para seus coaches, um grupo de treino, todo mundo indo para a mesma prova. Agrupe atletas em squads, como todos que vão correr Chicago, e trabalhe com o squad inteiro de uma vez no assistente.",
+          "steps": [
+            "Abra um chat em grupo com coaches, atletas ou os dois.",
+            "Agrupe atletas em um squad, como todos que vão correr Chicago.",
+            "Trabalhe com o squad inteiro de uma vez no assistente."
+          ],
+          "specs": [
+            {
+              "label": "Chats em grupo",
+              "value": "Coaches, atletas ou os dois"
+            },
+            {
+              "label": "Squads",
+              "value": "Visíveis só para coaches"
+            },
+            {
+              "label": "Assistente",
+              "value": "Trabalha com o squad inteiro"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-connector",
+          "category": "Equipe",
+          "title": "500 atletas configurados de uma vez",
+          "summary": "Atribua atletas aos coaches direto de uma planilha, pelo Claude ou pelo ChatGPT.",
+          "lead": "Conecte o augo ao Claude ou ao ChatGPT e atribua atletas aos coaches direto de uma planilha. Mantenha as atribuições sincronizadas com seu próprio sistema e crie chats em grupo do mesmo jeito. A mesma regra em todo lugar: coaches só veem os próprios atletas.",
+          "steps": [
+            "Adicione o augo como conector no Claude ou no ChatGPT.",
+            "Compartilhe sua planilha de atletas e coaches.",
+            "Peça para atribuir todo mundo e criar os chats em grupo."
+          ],
+          "specs": [
+            {
+              "label": "Funciona com",
+              "value": "Claude e ChatGPT"
+            },
+            {
+              "label": "Faz",
+              "value": "Atribui coaches, cria chats em grupo"
+            },
+            {
+              "label": "Acesso",
+              "value": "Coaches só veem os próprios atletas"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-billing",
+          "category": "Equipe",
+          "title": "Coaches são grátis. Uma cobrança.",
+          "summary": "Você paga por atleta, não por coach. A partir de 50 atletas, o preço por atleta cai.",
+          "lead": "A cobrança fica com o dono da equipe, e um atleta com dois coaches conta uma vez só. A partir de 50 atletas, o preço por atleta cai conforme sua equipe cresce. Já usa o augo? A gente migra sua assinatura.",
+          "steps": [
+            "O dono da equipe fica com a assinatura.",
+            "Adicione quantos coaches precisar, de graça.",
+            "Pague por atleta; um atleta compartilhado conta uma vez."
+          ],
+          "specs": [
+            {
+              "label": "Coaches",
+              "value": "Grátis"
+            },
+            {
+              "label": "Você paga",
+              "value": "Por atleta, em uma cobrança"
+            },
+            {
+              "label": "50+ atletas",
+              "value": "Preço menor por atleta"
+            }
+          ],
+          "proof": ""
+        }
+      ]
+    },
     "devices": {
       "eyebrow": "Dispositivos",
       "title": "Onde você usa a augo",
@@ -1738,6 +1975,7 @@
       "what": "O que faz",
       "coaches": "Coaches",
       "athletes": "Atletas",
+      "teams": "Equipes",
       "migration": "Migração",
       "setup": "Dispositivos, integrações e migração"
     },
@@ -1801,6 +2039,10 @@
         {
           "question": "Posso testar todas as funcionalidades antes de pagar?",
           "answer": "Sim. Todo coach começa com um teste grátis de 14 dias, sem cartão de crédito. Se precisar de mais tempo para decidir, é só pedir."
+        },
+        {
+          "question": "O augo funciona para equipes de coaching?",
+          "answer": "Sim. A equipe ganha um espaço único para todos os coaches e atletas, decide quais coaches veem quais atletas e compartilha uma biblioteca de treinos da equipe. Especialistas como nutricionistas, coaches mentais e fisioterapeutas entram como coaches. Coaches são grátis: a equipe paga por atleta, em uma única cobrança, e a partir de 50 atletas o preço por atleta cai."
         }
       ]
     },

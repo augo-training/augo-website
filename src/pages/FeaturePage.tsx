@@ -34,13 +34,14 @@ export default function FeaturePage() {
 
     const coach = t('features.coach.items', { returnObjects: true }) as FeatureItem[]
     const athlete = t('features.athlete.items', { returnObjects: true }) as FeatureItem[]
+    const team = t('features.team.items', { returnObjects: true }) as FeatureItem[]
     const migration = t('features.migration.item', { returnObjects: true }) as FeatureItem
 
     // Tile order, so previous and next walk the index.
     const topics: Topic[] = [
         { id: SECTION_IDS.devices, title: t('features.devices.title'), summary: t('features.devices.lead') },
         { id: SECTION_IDS.integrations, title: t('features.integrations.title'), summary: t('features.integrations.lead') },
-        ...[migration, ...coach, ...athlete].map((item) => ({ id: item.id, title: item.title, summary: item.summary, item })),
+        ...[migration, ...coach, ...athlete, ...team].map((item) => ({ id: item.id, title: item.title, summary: item.summary, item })),
     ]
 
     const id = featureIdForSlug(slug)

@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import FeatureVisual from './FeatureVisual'
 import { trackCtaClicked } from '../../utils/analytics'
-import { FEATURE_CALLS, FEATURE_GUIDES, FEATURE_VISUALS, SUPPORT_SLUGS, type FeatureItem } from './constants'
+import { FEATURE_CALLS, FEATURE_CONTACT, FEATURE_GUIDES, FEATURE_VISUALS, SUPPORT_SLUGS, type FeatureItem } from './constants'
 
 /** One feature in full, on its own page: the detail on the left, the render on the right. */
 export default function FeatureDetail({ item }: { item: FeatureItem }) {
@@ -14,6 +14,7 @@ export default function FeatureDetail({ item }: { item: FeatureItem }) {
           ? `/en/support/${slug}/`
           : undefined
     const call = FEATURE_CALLS[item.id]
+    const contactHref = FEATURE_CONTACT.has(item.id) ? `/${i18n.language || 'en'}/contact` : undefined
 
     return (
         <div className="grid md:grid-cols-2 gap-10 md:gap-16 items-start">
@@ -66,6 +67,21 @@ export default function FeatureDetail({ item }: { item: FeatureItem }) {
                             className="btn-gradient inline-flex items-center justify-center h-12 px-6 rounded-lg font-mono text-sm font-extrabold tracking-[2px] uppercase text-white hover:brightness-110 transition-all duration-200"
                         >
                             {t('features.guide.bookCall')}
+                        </a>
+                    )}
+                    {contactHref && (
+                        <a
+                            href={contactHref}
+                            onClick={() =>
+                                void trackCtaClicked({
+                                    cta_text: t('features.guide.talkToUs'),
+                                    cta_location: `features_${item.id}`,
+                                    destination: contactHref,
+                                })
+                            }
+                            className="btn-gradient inline-flex items-center justify-center h-12 px-6 rounded-lg font-mono text-sm font-extrabold tracking-[2px] uppercase text-white hover:brightness-110 transition-all duration-200"
+                        >
+                            {t('features.guide.talkToUs')}
                         </a>
                     )}
                     {learnMoreHref && (

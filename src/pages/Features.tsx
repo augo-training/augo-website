@@ -39,6 +39,7 @@ export default function Features() {
     const featureList = [
         ...(t('features.coach.items', { returnObjects: true }) as FeatureItem[]),
         ...(t('features.athlete.items', { returnObjects: true }) as FeatureItem[]),
+        ...(t('features.team.items', { returnObjects: true }) as FeatureItem[]),
         t('features.migration.item', { returnObjects: true }) as FeatureItem,
     ].map((item) => item.title)
 

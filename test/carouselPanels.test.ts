@@ -17,6 +17,7 @@ type Lang = keyof typeof LOCALES
 const SECTIONS = [
     { key: 'coaches' as const, file: 'CoachesSection.tsx', fields: ['headline', 'body', 'tagline'] },
     { key: 'athletes' as const, file: 'AthletesSection.tsx', fields: ['headline', 'body'] },
+    { key: 'teams' as const, file: 'TeamsSection.tsx', fields: ['headline', 'body', 'tagline'] },
 ]
 
 function source(file: string): string {
@@ -49,9 +50,12 @@ describe.each(SECTIONS)('$key carousel panels', ({ key, file, fields }) => {
     })
 })
 
-describe('coaches panel links', () => {
+describe.each([
+    { key: 'coaches' as const, file: 'CoachesSection.tsx' },
+    { key: 'teams' as const, file: 'TeamsSection.tsx' },
+])('$key panel links', ({ key, file }) => {
     it('has one panelLinks entry per panel', () => {
-        const line = source('CoachesSection.tsx').match(/const panelLinks: \(string \| null\)\[\] = \[(.*?)\]/s)?.[1] ?? ''
-        expect(line.split(',').filter((s) => s.trim())).toHaveLength(en.coaches.panels.length)
+        const line = source(file).match(/const panelLinks: \(string \| null\)\[\] = \[(.*?)\]/s)?.[1] ?? ''
+        expect(line.split(',').filter((s) => s.trim())).toHaveLength(en[key].panels.length)
     })
 })

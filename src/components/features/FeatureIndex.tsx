@@ -99,6 +99,7 @@ export default function FeatureIndex() {
     const { lang = 'en' } = useParams<{ lang: string }>()
     const coach = t('features.coach.items', { returnObjects: true }) as FeatureItem[]
     const athlete = t('features.athlete.items', { returnObjects: true }) as FeatureItem[]
+    const team = t('features.team.items', { returnObjects: true }) as FeatureItem[]
     const migration = t('features.migration', { returnObjects: true }) as { label: string; item: FeatureItem }
 
     const group = (id: string, heading: string, cards: ReactNode, columns = 'sm:grid-cols-3 lg:grid-cols-4') => (
@@ -172,6 +173,7 @@ export default function FeatureIndex() {
                 )}
                 {group('index-coaches', t('features.guide.coachHeading'), featureCards(coach))}
                 {group('index-athletes', t('features.guide.athleteHeading'), featureCards(athlete))}
+                {group('index-teams', t('features.guide.teamHeading'), featureCards(team))}
             </div>
         </section>
     )

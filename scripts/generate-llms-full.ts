@@ -27,6 +27,7 @@ interface FeaturesCopy {
   hero: { title: string }
   coach: { items: Item[] }
   athlete: { items: Item[] }
+  team: { items: Item[] }
   migration: { label: string; item: Item }
   devices: { title: string; lead: string; coach: { title: string; body: string }; athlete: { title: string; body: string } }
   integrations: {
@@ -38,7 +39,7 @@ interface FeaturesCopy {
     more: { title: string; items: { title: string; body: string }[] }
   }
   faq: { title: string; items: { question: string; answer: string }[] }
-  guide: { coachHeading: string; athleteHeading: string; howItWorks: string }
+  guide: { coachHeading: string; athleteHeading: string; teamHeading: string; howItWorks: string }
 }
 
 const PAGE = `${BASE_URL}/en/features/`
@@ -65,6 +66,9 @@ export function renderLlmsFull(f: FeaturesCopy): string {
     `## ${f.guide.athleteHeading}`,
     '',
     ...f.athlete.items.map((i) => feature(i, f.guide) + '\n'),
+    `## ${f.guide.teamHeading}`,
+    '',
+    ...f.team.items.map((i) => feature(i, f.guide) + '\n'),
     `## ${f.devices.title}`,
     '',
     f.devices.lead,

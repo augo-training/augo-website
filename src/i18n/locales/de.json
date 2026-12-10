@@ -134,6 +134,48 @@
     "headline1": "Was Coaches",
     "headline2": "über augo sagen"
   },
+  "teams": {
+    "tag": "FÜR TEAMS",
+    "panels": [
+      {
+        "headline": "Ein Workspace.\nDein ganzes Team.",
+        "body": "Dein Coaching-Business bekommt einen eigenen Bereich in augo, mit deinem Namen und Logo. Alle Coaches, Athleten und Workouts an einem Ort, mit einer Rechnung.",
+        "tagline": "Schluss mit lauter getrennten Accounts."
+      },
+      {
+        "headline": "Du entscheidest,\nwer wen coacht.",
+        "body": "Weise jedem Athleten einen oder mehrere Coaches zu. Jeder Coach sieht nur die Athleten, die ihm zugewiesen sind: in der App, im Assistenten und über den Connector. Jeder zugewiesene Coach hat seinen eigenen Eins-zu-eins-Chat mit dem Athleten.",
+        "tagline": "Einen Athleten teilen, ohne alles zu teilen."
+      },
+      {
+        "headline": "Jede Expertise,\ndie dein Athlet braucht.",
+        "body": "Hol Sporternährungsberater, Mentalcoaches, Physios und Krafttrainer in dein Team und weise sie den Athleten zu, die sie brauchen. Jede Expertin und jeder Experte hat einen eigenen Chat mit dem Athleten. Der Krafttrainer plant Gym-Einheiten im selben Kalender wie Läufe und Radeinheiten. Experten kommen als Coaches dazu und kosten nichts extra.",
+        "tagline": "Jeder Athlet hat ein ganzes Team hinter sich, nicht nur einen Plan."
+      },
+      {
+        "headline": "Deine Methodik,\nin einer Bibliothek.",
+        "body": "Jeder Coach behält seine private Workout-Bibliothek. Dazu teilt das Team eine Bibliothek, die jeder Coach ergänzen und bearbeiten kann.",
+        "tagline": "Neue Coaches nutzen deine Einheiten ab Tag eins."
+      },
+      {
+        "headline": "Gruppenchats.\nSquads.",
+        "body": "Starte Chats mit beliebigen Coaches und Athleten: ein Kanal für deine Coaches, eine Trainingsgruppe, alle, die zum selben Rennen fahren. Fasse Athleten in Squads zusammen, etwa alle für den Chicago-Marathon, und arbeite im Assistenten mit dem ganzen Squad auf einmal.",
+        "tagline": "Erreiche das ganze Team oder genau die Richtigen."
+      },
+      {
+        "headline": "500 Athleten?\nIn einem Rutsch eingerichtet.",
+        "body": "Verbinde augo mit Claude oder ChatGPT und weise Athleten direkt aus einer Tabelle ihren Coaches zu. Halte Zuweisungen mit deinem eigenen System synchron und erstelle Gruppenchats auf dieselbe Weise.",
+        "tagline": "Überall dieselbe Regel: Coaches sehen nur ihre eigenen Athleten.",
+        "linkLabel": "Zum Connector"
+      },
+      {
+        "headline": "Coaches sind gratis.\nEine Rechnung.",
+        "body": "Du zahlst pro Athlet, nicht pro Coach. Die Abrechnung liegt beim Team-Owner, und ein Athlet mit zwei Coaches zählt nur einmal. Ab 50 Athleten sinkt der Preis pro Athlet, je größer dein Kader wird.",
+        "tagline": "Schon bei augo? Wir ziehen dein Abo für dich um.",
+        "linkLabel": "50+ Athleten? Sprich mit uns über Mengenpreise"
+      }
+    ]
+  },
   "advisors": {
     "headline1": "Unsere",
     "headline2": "Berater",
@@ -1124,9 +1166,11 @@
     "guide": {
       "coachHeading": "Für Coaches",
       "athleteHeading": "Für Athleten",
+      "teamHeading": "Für Teams",
       "howItWorks": "So funktioniert's",
       "bookCall": "Onboarding-Call buchen",
-      "learnMore": "Mehr dazu im Support"
+      "learnMore": "Mehr dazu im Support",
+      "talkToUs": "Sprich mit uns über Mengenpreise"
     },
     "coach": {
       "items": [
@@ -1622,6 +1666,199 @@
         }
       ]
     },
+    "team": {
+      "items": [
+        {
+          "id": "t-workspace",
+          "category": "Team",
+          "title": "Ein Workspace für dein ganzes Team",
+          "summary": "Dein Coaching-Business an einem Ort, mit deinem Namen und Logo: alle Coaches, Athleten und Workouts mit einer Rechnung.",
+          "lead": "Dein Coaching-Business bekommt einen eigenen Bereich in augo. Lade deine Coaches ein, hol deine Athleten dazu und sieh Coaches, Athleten und Squads nebeneinander. Schluss mit lauter getrennten Accounts.",
+          "steps": [
+            "Erstelle dein Team und füge Namen und Logo hinzu.",
+            "Lade deine Coaches per E-Mail ein.",
+            "Hol deine Athleten dazu und weise sie Coaches zu."
+          ],
+          "specs": [
+            {
+              "label": "Rollen",
+              "value": "Owner und Coaches"
+            },
+            {
+              "label": "Coaches",
+              "value": "So viele du brauchst"
+            },
+            {
+              "label": "Abrechnung",
+              "value": "Eine Rechnung, beim Owner"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-assign",
+          "category": "Team",
+          "title": "Du entscheidest, wer wen coacht",
+          "summary": "Weise jedem Athleten einen oder mehrere Coaches zu. Jeder Coach sieht nur seine Athleten.",
+          "lead": "Weise jedem Athleten einen oder mehrere Coaches zu. Jeder Coach sieht nur seine eigenen Athleten: in der App, im Assistenten und über den Connector. Jeder zugewiesene Coach hat seinen eigenen Eins-zu-eins-Chat mit dem Athleten. Einen Athleten teilen, ohne alles zu teilen.",
+          "steps": [
+            "Öffne die Athletenliste deines Teams.",
+            "Wähle für jeden Athleten einen oder mehrere Coaches.",
+            "Jeder Coach bekommt seinen eigenen Chat mit dem Athleten."
+          ],
+          "specs": [
+            {
+              "label": "Coaches pro Athlet",
+              "value": "Einer oder mehrere"
+            },
+            {
+              "label": "Jeder Coach sieht",
+              "value": "Nur seine Athleten"
+            },
+            {
+              "label": "Gilt für",
+              "value": "App, Assistent und Connector"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-experts",
+          "category": "Team",
+          "title": "Jede Expertise, die dein Athlet braucht",
+          "summary": "Hol Ernährungsberater, Mentalcoaches, Physios und Krafttrainer in dein Team, ohne Mehrkosten.",
+          "lead": "Hol Sporternährungsberater, Mentalcoaches, Physios und Krafttrainer in dein Team und weise sie den Athleten zu, die sie brauchen. Jede Expertin und jeder Experte hat einen eigenen Chat mit dem Athleten, und der Krafttrainer plant Gym-Einheiten im selben Kalender wie Läufe und Radeinheiten. Experten kommen als Coaches dazu und kosten nichts extra.",
+          "steps": [
+            "Lade die Expertin oder den Experten als Coach ins Team ein.",
+            "Weise sie den Athleten zu, die sie brauchen.",
+            "Sie chatten mit dem Athleten und planen im selben Kalender."
+          ],
+          "specs": [
+            {
+              "label": "Experten",
+              "value": "Ernährung, Mental, Physio, Kraft"
+            },
+            {
+              "label": "Kosten",
+              "value": "Gratis, wie jeder Coach"
+            },
+            {
+              "label": "Chat",
+              "value": "Eins zu eins mit jedem Athleten"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-library",
+          "category": "Team",
+          "title": "Deine Methodik, in einer Bibliothek",
+          "summary": "Eine Team-Bibliothek, die jeder Coach ergänzen und bearbeiten kann, neben der privaten jedes Coaches.",
+          "lead": "Jeder Coach behält seine private Workout-Bibliothek. Dazu teilt das Team eine Bibliothek, die jeder Coach ergänzen und bearbeiten kann. So nutzen neue Coaches deine Einheiten ab Tag eins.",
+          "steps": [
+            "Speichere ein Workout in der Team-Bibliothek.",
+            "Jeder Coach im Team kann es nutzen und bearbeiten.",
+            "Deine eigenen Einheiten bleiben in deiner privaten Bibliothek."
+          ],
+          "specs": [
+            {
+              "label": "Bibliotheken",
+              "value": "Team und privat"
+            },
+            {
+              "label": "Team-Bibliothek",
+              "value": "Jeder Coach kann bearbeiten"
+            },
+            {
+              "label": "Private Bibliothek",
+              "value": "Nur du"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-squads",
+          "category": "Team",
+          "title": "Gruppenchats und Squads",
+          "summary": "Chatte mit beliebigen Coaches und Athleten und fasse Athleten in Squads zusammen.",
+          "lead": "Starte Chats mit beliebigen Coaches und Athleten: ein Kanal für deine Coaches, eine Trainingsgruppe, alle, die zum selben Rennen fahren. Fasse Athleten in Squads zusammen, etwa alle für den Chicago-Marathon, und arbeite im Assistenten mit dem ganzen Squad auf einmal.",
+          "steps": [
+            "Starte einen Gruppenchat mit Coaches, Athleten oder beiden.",
+            "Fasse Athleten in einem Squad zusammen, etwa alle für Chicago.",
+            "Arbeite im Assistenten mit dem ganzen Squad auf einmal."
+          ],
+          "specs": [
+            {
+              "label": "Gruppenchats",
+              "value": "Coaches, Athleten oder beide"
+            },
+            {
+              "label": "Squads",
+              "value": "Nur für Coaches sichtbar"
+            },
+            {
+              "label": "Assistent",
+              "value": "Arbeitet mit ganzen Squads"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-connector",
+          "category": "Team",
+          "title": "500 Athleten in einem Rutsch eingerichtet",
+          "summary": "Weise Athleten direkt aus einer Tabelle ihren Coaches zu, über Claude oder ChatGPT.",
+          "lead": "Verbinde augo mit Claude oder ChatGPT und weise Athleten direkt aus einer Tabelle ihren Coaches zu. Halte Zuweisungen mit deinem eigenen System synchron und erstelle Gruppenchats auf dieselbe Weise. Überall dieselbe Regel: Coaches sehen nur ihre eigenen Athleten.",
+          "steps": [
+            "Füge augo als Connector in Claude oder ChatGPT hinzu.",
+            "Teile deine Tabelle mit Athleten und Coaches.",
+            "Lass alle zuweisen und die Gruppenchats erstellen."
+          ],
+          "specs": [
+            {
+              "label": "Funktioniert mit",
+              "value": "Claude und ChatGPT"
+            },
+            {
+              "label": "Erledigt",
+              "value": "Coaches zuweisen, Gruppenchats erstellen"
+            },
+            {
+              "label": "Zugriff",
+              "value": "Coaches sehen nur ihre Athleten"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-billing",
+          "category": "Team",
+          "title": "Coaches sind gratis. Eine Rechnung.",
+          "summary": "Du zahlst pro Athlet, nicht pro Coach. Ab 50 Athleten sinkt der Preis pro Athlet.",
+          "lead": "Die Abrechnung liegt beim Team-Owner, und ein Athlet mit zwei Coaches zählt nur einmal. Ab 50 Athleten sinkt der Preis pro Athlet, je größer dein Kader wird. Schon bei augo? Wir ziehen dein Abo für dich um.",
+          "steps": [
+            "Der Team-Owner hat das Abo.",
+            "Füge so viele Coaches hinzu, wie du brauchst, gratis.",
+            "Zahl pro Athlet; ein geteilter Athlet zählt einmal."
+          ],
+          "specs": [
+            {
+              "label": "Coaches",
+              "value": "Gratis"
+            },
+            {
+              "label": "Du zahlst",
+              "value": "Pro Athlet, mit einer Rechnung"
+            },
+            {
+              "label": "50+ Athleten",
+              "value": "Niedrigerer Preis pro Athlet"
+            }
+          ],
+          "proof": ""
+        }
+      ]
+    },
     "devices": {
       "eyebrow": "Geräte",
       "title": "Wo du augo nutzt",
@@ -1738,6 +1975,7 @@
       "what": "Was sie macht",
       "coaches": "Coaches",
       "athletes": "Athleten",
+      "teams": "Teams",
       "migration": "Migration",
       "setup": "Geräte, Integrationen und Migration"
     },
@@ -1801,6 +2039,10 @@
         {
           "question": "Kann ich jede Funktion testen, bevor ich zahle?",
           "answer": "Ja. Jeder Coach startet mit einer 14-tägigen kostenlosen Testphase, ohne Kreditkarte. Wenn du länger brauchst, sag uns einfach Bescheid."
+        },
+        {
+          "question": "Funktioniert augo für Coaching-Teams?",
+          "answer": "Ja. Ein Team bekommt einen Workspace für alle Coaches und Athleten, entscheidet, welcher Coach welche Athleten sieht, und teilt eine Team-Bibliothek für Workouts. Experten wie Ernährungsberater, Mentalcoaches und Physios kommen als Coaches dazu. Coaches sind gratis: Das Team zahlt pro Athlet, mit einer Rechnung, und ab 50 Athleten sinkt der Preis pro Athlet."
         }
       ]
     },

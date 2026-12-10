@@ -28,6 +28,13 @@ export const FEATURE_SLUGS: Record<string, string> = {
     'a-trends': 'athlete-trends',
     'a-recovery': 'athlete-recovery-data',
     'a-free': 'free-for-athletes',
+    't-workspace': 'team-workspace',
+    't-assign': 'assign-coaches-to-athletes',
+    't-experts': 'multi-expert-coaching',
+    't-library': 'team-workout-library',
+    't-squads': 'group-chats-and-squads',
+    't-connector': 'bulk-athlete-setup',
+    't-billing': 'team-billing',
 }
 
 /** Paths under /:lang, for routes.ts. */

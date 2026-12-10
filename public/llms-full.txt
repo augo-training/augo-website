@@ -318,6 +318,127 @@ How it works:
 
 Details: https://www.augotraining.com/en/features/free-for-athletes/
 
+## For teams
+
+### One workspace for your whole team
+
+Your coaching business in one place, with your name and logo: every coach, athlete and workout under one bill.
+
+Your coaching business gets its own space in augo. Invite your coaches, bring your athletes in, and see your coaches, athletes and squads side by side. No more stitching together separate accounts.
+
+How it works:
+1. Create your team and add your name and logo.
+2. Invite your coaches by email.
+3. Bring your athletes in and assign them to coaches.
+
+- Roles: Owner and coaches
+- Coaches: As many as you need
+- Billing: One bill, with the owner
+
+Details: https://www.augotraining.com/en/features/team-workspace/
+
+### Decide who coaches whom
+
+Assign one or more coaches to each athlete. Each coach sees only the athletes assigned to them.
+
+Assign one or more coaches to each athlete. Each coach sees only their own athletes, in the app, in the assistant and through the connector, and every assigned coach gets their own one-on-one chat with the athlete. Share an athlete without sharing everything.
+
+How it works:
+1. Open your team's athlete list.
+2. Pick one or more coaches for each athlete.
+3. Each coach gets their own chat with the athlete.
+
+- Coaches per athlete: One or more
+- Each coach sees: Only their athletes
+- Applies to: App, assistant and connector
+
+Details: https://www.augotraining.com/en/features/assign-coaches-to-athletes/
+
+### Every expert your athlete needs
+
+Bring nutritionists, mental coaches, physios and strength coaches onto your team, at no extra cost.
+
+Add sports nutritionists, mental coaches, physios and strength coaches to your team, and assign them to the athletes who need them. Each expert gets their own chat with the athlete, and the strength coach builds gym sessions on the same calendar as the runs and rides. Experts join as coaches, so they cost nothing extra.
+
+How it works:
+1. Invite the expert to your team as a coach.
+2. Assign them to the athletes who need them.
+3. They chat with the athlete and plan on the same calendar.
+
+- Experts: Nutrition, mental, physio, strength
+- Cost: Free, like every coach
+- Chat: One-on-one with each athlete
+
+Details: https://www.augotraining.com/en/features/multi-expert-coaching/
+
+### Your methodology, in one library
+
+A team library every coach can add to and edit, next to each coach's private one.
+
+Every coach keeps a private workout library. The team also shares one library that every coach can add to and edit, so new coaches use your sessions from day one.
+
+How it works:
+1. Save a workout to the team library.
+2. Every coach on the team can use and edit it.
+3. Keep your own sessions in your private library.
+
+- Libraries: Team and private
+- Team library: Every coach can edit
+- Private library: Only you
+
+Details: https://www.augotraining.com/en/features/team-workout-library/
+
+### Group chats and squads
+
+Chat with any mix of coaches and athletes, and group athletes into squads.
+
+Open a chat with any mix of coaches and athletes: a channel for your coaches, a training group, everyone heading to the same race. Group athletes into squads, like everyone racing Chicago, and work with the whole squad at once in the assistant.
+
+How it works:
+1. Start a group chat with coaches, athletes or both.
+2. Group athletes into a squad, like everyone racing Chicago.
+3. Work with the whole squad at once in the assistant.
+
+- Group chats: Coaches, athletes or both
+- Squads: Seen only by coaches
+- Assistant: Works on a whole squad
+
+Details: https://www.augotraining.com/en/features/group-chats-and-squads/
+
+### Set up 500 athletes in one go
+
+Assign athletes to coaches straight from a spreadsheet, through Claude or ChatGPT.
+
+Connect augo to Claude or ChatGPT and assign athletes to coaches straight from a spreadsheet. Keep assignments in sync with your own system, and create group chats the same way. Same rule everywhere: coaches only see their own athletes.
+
+How it works:
+1. Add augo as a connector in Claude or ChatGPT.
+2. Share your sheet of athletes and coaches.
+3. Ask it to assign everyone and create the group chats.
+
+- Works with: Claude and ChatGPT
+- Does: Assigns coaches, creates group chats
+- Access: Coaches see only their athletes
+
+Details: https://www.augotraining.com/en/features/bulk-athlete-setup/
+
+### Coaches are free. One bill.
+
+Pay per athlete, not per coach. From 50 athletes, the price per athlete drops.
+
+Billing sits with the team owner, and an athlete shared by two coaches counts once. From 50 athletes, the price per athlete drops as your roster grows. Already on augo? We move your subscription over.
+
+How it works:
+1. The team owner holds the subscription.
+2. Add as many coaches as you need, free.
+3. Pay per athlete; a shared athlete counts once.
+
+- Coaches: Free
+- You pay: Per athlete, on one bill
+- 50+ athletes: Lower price per athlete
+
+Details: https://www.augotraining.com/en/features/team-billing/
+
 ## Where you use augo
 
 Coaches work from the web or their phone. Athletes use the augo app on iOS and Android.
@@ -403,3 +524,7 @@ augo is built for endurance coaches: running, cycling and triathlon, with streng
 ### Can I try every feature before paying?
 
 Yes. Every coach starts with a 14-day free trial, no credit card needed. If you need longer to decide, just ask us.
+
+### Does augo work for coaching teams?
+
+Yes. A team gets one workspace for every coach and athlete, decides which coaches see which athletes, and shares a team workout library. Experts like nutritionists, mental coaches and physios join as coaches. Coaches are free: the team pays per athlete, on one bill, and from 50 athletes the price per athlete drops.

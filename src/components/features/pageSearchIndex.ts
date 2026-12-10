@@ -34,6 +34,13 @@ export const FEATURE_KEYWORDS: Record<string, string[]> = {
     'a-trends': ['volume', 'progress', 'race countdown', 'charts', 'pain', 'feeling'],
     'a-recovery': ['whoop', 'oura', 'hrv', 'sleep', 'apple health', 'wearable'],
     'a-free': ['price', 'cost', 'pay', 'free', 'subscription', 'premium', 'paywall'],
+    't-workspace': ['team', 'teams', 'organization', 'organisation', 'club', 'academy', 'enterprise', 'multiple coaches', 'logo', 'invite coach'],
+    't-assign': ['assign', 'assign coach', 'share athlete', 'permissions', 'access', 'co-coach', 'multiple coaches'],
+    't-experts': ['nutritionist', 'dietitian', 'physio', 'physiotherapist', 'mental coach', 'psychologist', 'experts', 'multidisciplinary'],
+    't-library': ['team library', 'shared library', 'templates', 'methodology'],
+    't-squads': ['group chat', 'groups', 'squad', 'channel', 'team chat', 'broadcast'],
+    't-connector': ['bulk', 'spreadsheet', 'csv', 'import athletes', 'mcp', 'claude', 'chatgpt'],
+    't-billing': ['volume pricing', 'discount', 'invoice', 'billing', 'per athlete', 'enterprise', 'team price'],
 }
 
 const INTEGRATION_KEYWORDS = [
@@ -49,6 +56,7 @@ const DEVICE_KEYWORDS = ['devices', 'web app', 'web version', 'browser', 'deskto
 interface PageCopy {
     coach: FeatureItem[]
     athlete: FeatureItem[]
+    team: FeatureItem[]
     migration: FeatureItem
     devices: { title: string; lead: string; text: string[] }
     integrations: { title: string; lead: string; text: string[] }
@@ -90,7 +98,7 @@ export function buildFeaturesSearch(copy: PageCopy): { index: SupportSearchIndex
         hits[article.slug] = { hash: article.slug, title: article.title, summary: article.summary }
     }
 
-    for (const [items, audience] of [[copy.coach, 'coach'], [copy.athlete, 'athlete'], [[copy.migration], 'coach']] as const) {
+    for (const [items, audience] of [[copy.coach, 'coach'], [copy.athlete, 'athlete'], [copy.team, 'coach'], [[copy.migration], 'coach']] as const) {
         for (const item of items) {
             add(
                 doc(
