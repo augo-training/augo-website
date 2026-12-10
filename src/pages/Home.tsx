@@ -6,6 +6,7 @@ import ConnectsSection from '../components/ConnectsSection'
 import EmpowerSection from '../components/EmpowerSection'
 import CoachesSection from '../components/CoachesSection'
 import AthletesSection from '../components/AthletesSection'
+import TeamsSection from '../components/TeamsSection'
 import TestimonialsSection from '../components/TestimonialsSection'
 import AthleteTestimonialsSection from '../components/AthleteTestimonialsSection'
 import AboutSection from '../components/AboutSection'
@@ -27,6 +28,7 @@ function Home() {
     const heroRef = useTrackSectionView('hero', 'home')
     const coachesRef = useTrackSectionView('coaches', 'home')
     const athletesRef = useTrackSectionView('athletes', 'home')
+    const teamsRef = useTrackSectionView('teams', 'home')
     const testimonialsRef = useTrackSectionView('testimonials', 'home')
     const athleteTestimonialsRef = useTrackSectionView('athlete-testimonials', 'home')
     const aboutRef = useTrackSectionView('about', 'home')
@@ -57,6 +59,7 @@ function Home() {
             <EmpowerSection />
             <div ref={coachesRef}><CoachesSection /></div>
             <div ref={athletesRef}><AthletesSection /></div>
+            <div ref={teamsRef}><TeamsSection /></div>
             <div ref={testimonialsRef}><TestimonialsSection /></div>
             <div ref={athleteTestimonialsRef}><AthleteTestimonialsSection /></div>
             <div ref={aboutRef}><AboutSection /></div>

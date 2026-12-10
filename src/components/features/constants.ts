@@ -13,6 +13,13 @@ import dashboard from '../../assets/images/app_web_dashboard.png?w=1280&format=w
 import athleteWorkout from '../../assets/images/img_for_athletes_workout.png?w=960&format=webp'
 import athleteStrength from '../../assets/images/img_for_athletes_strength.png?w=960&format=webp'
 import athleteTrends from '../../assets/images/img_for_athletes_trends.png?w=960&format=webp'
+import teamWorkspace from '../../assets/images/img_section_teams_workspace.png?w=960&format=webp'
+import teamAssign from '../../assets/images/img_section_teams_assign.png?w=960&format=webp'
+import teamExperts from '../../assets/images/img_section_teams_experts.png?w=960&format=webp'
+import teamLibrary from '../../assets/images/img_section_teams_library.png?w=960&format=webp'
+import teamSquads from '../../assets/images/img_section_teams_squads.png?w=960&format=webp'
+import teamConnector from '../../assets/images/img_section_teams_connector.png?w=960&format=webp'
+import teamBilling from '../../assets/images/img_section_teams_invoice.png?w=960&format=webp'
 import { ONBOARDING_CALL_URL } from '../../data/onboarding'
 
 /**
@@ -66,6 +73,13 @@ export const FEATURE_VISUALS: Record<string, FeatureVisual> = {
     'a-recovery': { src: recovery, shape: 'square' },
     // Placeholder until we have a current athlete home screen: the newest athlete render.
     'a-free': { src: athleteTrends, shape: 'square' },
+    't-workspace': { src: teamWorkspace, shape: 'square' },
+    't-assign': { src: teamAssign, shape: 'square' },
+    't-experts': { src: teamExperts, shape: 'square' },
+    't-library': { src: teamLibrary, shape: 'square' },
+    't-squads': { src: teamSquads, shape: 'square' },
+    't-connector': { src: teamConnector, shape: 'square' },
+    't-billing': { src: teamBilling, shape: 'square' },
 }
 
 /** Support articles are English-only, so these always link to /en/support. */
@@ -89,7 +103,11 @@ export const SUPPORT_SLUGS: Record<string, string> = {
  */
 export const FEATURE_GUIDES: Record<string, string> = {
     connector: '/mcp/',
+    't-connector': '/mcp/',
 }
+
+/** Features that link to the contact page, for a conversation rather than a guide. */
+export const FEATURE_CONTACT = new Set(['t-billing'])
 
 /** Features with a booking button of their own, keyed by feature id. */
 export const FEATURE_CALLS: Record<string, string> = {

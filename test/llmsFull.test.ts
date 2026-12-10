@@ -8,7 +8,7 @@ describe('llms-full.txt', () => {
     const text = renderLlmsFull(en.features)
 
     it('covers every feature on the Features page', () => {
-        const items = [...en.features.coach.items, ...en.features.athlete.items, en.features.migration.item]
+        const items = [...en.features.coach.items, ...en.features.athlete.items, ...en.features.team.items, en.features.migration.item]
         for (const item of items) {
             expect(text).toContain(`### ${item.title}`)
             expect(text).toContain(item.lead)

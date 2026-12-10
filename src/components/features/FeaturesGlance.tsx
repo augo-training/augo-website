@@ -19,6 +19,7 @@ export default function FeaturesGlance() {
     const { lang = 'en' } = useParams<{ lang: string }>()
     const coach = t('features.coach.items', { returnObjects: true }) as FeatureItem[]
     const athlete = t('features.athlete.items', { returnObjects: true }) as FeatureItem[]
+    const team = t('features.team.items', { returnObjects: true }) as FeatureItem[]
     const migration = t('features.migration.item', { returnObjects: true }) as FeatureItem
     const setup: Row[] = [
         { id: SECTION_IDS.devices, title: t('features.index.devicesTitle'), summary: t('features.index.devicesSummary') },
@@ -78,6 +79,7 @@ export default function FeaturesGlance() {
                     {group(t('features.glance.setup'), setup)}
                     {group(t('features.glance.coaches'), coach)}
                     {group(t('features.glance.athletes'), athlete)}
+                    {group(t('features.glance.teams'), team)}
                 </table>
             </div>
         </section>

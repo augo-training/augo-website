@@ -134,6 +134,48 @@
     "headline1": "What coaches",
     "headline2": "say about augo"
   },
+  "teams": {
+    "tag": "FOR TEAMS",
+    "panels": [
+      {
+        "headline": "One workspace.\nYour whole team.",
+        "body": "Your coaching business gets its own space in augo, with your name and logo. Every coach, athlete and workout sits in one place, under one bill.",
+        "tagline": "No more stitching together separate accounts."
+      },
+      {
+        "headline": "Decide who\ncoaches whom.",
+        "body": "Assign one or more coaches to each athlete. Each coach sees only the athletes assigned to them, in the app, in the assistant and through the connector. Every assigned coach gets their own one-on-one chat with the athlete.",
+        "tagline": "Share an athlete without sharing everything."
+      },
+      {
+        "headline": "Every expert\nyour athlete needs.",
+        "body": "Bring sports nutritionists, mental coaches, physios and strength coaches onto your team, and assign them to the athletes who need them. Each expert gets their own chat with the athlete. The strength coach builds gym sessions on the same calendar as the runs and rides. Experts join as coaches, so they cost nothing extra.",
+        "tagline": "Every athlete gets a whole team behind them, not just a plan."
+      },
+      {
+        "headline": "Your methodology,\nin one library.",
+        "body": "Every coach keeps a private workout library. The team also shares one library that every coach can add to and edit.",
+        "tagline": "New coaches use your sessions from day one."
+      },
+      {
+        "headline": "Group chats.\nSquads.",
+        "body": "Open a chat with any mix of coaches and athletes: a channel for your coaches, a training group, everyone heading to the same race. Group athletes into squads, like everyone racing Chicago, and work with the whole squad at once in the assistant.",
+        "tagline": "Reach the whole team, or just the right part of it."
+      },
+      {
+        "headline": "500 athletes?\nSet up in one go.",
+        "body": "Connect augo to Claude or ChatGPT and assign athletes to coaches straight from a spreadsheet. Keep assignments in sync with your own system, and create group chats the same way.",
+        "tagline": "Same rule everywhere: coaches only see their own athletes.",
+        "linkLabel": "See the connector"
+      },
+      {
+        "headline": "Coaches are free.\nOne bill.",
+        "body": "Pay per athlete, not per coach. Billing sits with the team owner, and an athlete shared by two coaches counts once. From 50 athletes, the price per athlete drops as your roster grows.",
+        "tagline": "Already on augo? We move your subscription over.",
+        "linkLabel": "50+ athletes? Talk to us about volume pricing"
+      }
+    ]
+  },
   "advisors": {
     "headline1": "Our",
     "headline2": "advisors",
@@ -1180,9 +1222,11 @@
     "guide": {
       "coachHeading": "For coaches",
       "athleteHeading": "For athletes",
+      "teamHeading": "For teams",
       "howItWorks": "How it works",
       "bookCall": "Book an onboarding call",
-      "learnMore": "Learn more in Support"
+      "learnMore": "Learn more in Support",
+      "talkToUs": "Talk to us about volume pricing"
     },
     "coach": {
       "items": [
@@ -1678,6 +1722,199 @@
         }
       ]
     },
+    "team": {
+      "items": [
+        {
+          "id": "t-workspace",
+          "category": "Team",
+          "title": "One workspace for your whole team",
+          "summary": "Your coaching business in one place, with your name and logo: every coach, athlete and workout under one bill.",
+          "lead": "Your coaching business gets its own space in augo. Invite your coaches, bring your athletes in, and see your coaches, athletes and squads side by side. No more stitching together separate accounts.",
+          "steps": [
+            "Create your team and add your name and logo.",
+            "Invite your coaches by email.",
+            "Bring your athletes in and assign them to coaches."
+          ],
+          "specs": [
+            {
+              "label": "Roles",
+              "value": "Owner and coaches"
+            },
+            {
+              "label": "Coaches",
+              "value": "As many as you need"
+            },
+            {
+              "label": "Billing",
+              "value": "One bill, with the owner"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-assign",
+          "category": "Team",
+          "title": "Decide who coaches whom",
+          "summary": "Assign one or more coaches to each athlete. Each coach sees only the athletes assigned to them.",
+          "lead": "Assign one or more coaches to each athlete. Each coach sees only their own athletes, in the app, in the assistant and through the connector, and every assigned coach gets their own one-on-one chat with the athlete. Share an athlete without sharing everything.",
+          "steps": [
+            "Open your team's athlete list.",
+            "Pick one or more coaches for each athlete.",
+            "Each coach gets their own chat with the athlete."
+          ],
+          "specs": [
+            {
+              "label": "Coaches per athlete",
+              "value": "One or more"
+            },
+            {
+              "label": "Each coach sees",
+              "value": "Only their athletes"
+            },
+            {
+              "label": "Applies to",
+              "value": "App, assistant and connector"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-experts",
+          "category": "Team",
+          "title": "Every expert your athlete needs",
+          "summary": "Bring nutritionists, mental coaches, physios and strength coaches onto your team, at no extra cost.",
+          "lead": "Add sports nutritionists, mental coaches, physios and strength coaches to your team, and assign them to the athletes who need them. Each expert gets their own chat with the athlete, and the strength coach builds gym sessions on the same calendar as the runs and rides. Experts join as coaches, so they cost nothing extra.",
+          "steps": [
+            "Invite the expert to your team as a coach.",
+            "Assign them to the athletes who need them.",
+            "They chat with the athlete and plan on the same calendar."
+          ],
+          "specs": [
+            {
+              "label": "Experts",
+              "value": "Nutrition, mental, physio, strength"
+            },
+            {
+              "label": "Cost",
+              "value": "Free, like every coach"
+            },
+            {
+              "label": "Chat",
+              "value": "One-on-one with each athlete"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-library",
+          "category": "Team",
+          "title": "Your methodology, in one library",
+          "summary": "A team library every coach can add to and edit, next to each coach's private one.",
+          "lead": "Every coach keeps a private workout library. The team also shares one library that every coach can add to and edit, so new coaches use your sessions from day one.",
+          "steps": [
+            "Save a workout to the team library.",
+            "Every coach on the team can use and edit it.",
+            "Keep your own sessions in your private library."
+          ],
+          "specs": [
+            {
+              "label": "Libraries",
+              "value": "Team and private"
+            },
+            {
+              "label": "Team library",
+              "value": "Every coach can edit"
+            },
+            {
+              "label": "Private library",
+              "value": "Only you"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-squads",
+          "category": "Team",
+          "title": "Group chats and squads",
+          "summary": "Chat with any mix of coaches and athletes, and group athletes into squads.",
+          "lead": "Open a chat with any mix of coaches and athletes: a channel for your coaches, a training group, everyone heading to the same race. Group athletes into squads, like everyone racing Chicago, and work with the whole squad at once in the assistant.",
+          "steps": [
+            "Start a group chat with coaches, athletes or both.",
+            "Group athletes into a squad, like everyone racing Chicago.",
+            "Work with the whole squad at once in the assistant."
+          ],
+          "specs": [
+            {
+              "label": "Group chats",
+              "value": "Coaches, athletes or both"
+            },
+            {
+              "label": "Squads",
+              "value": "Seen only by coaches"
+            },
+            {
+              "label": "Assistant",
+              "value": "Works on a whole squad"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-connector",
+          "category": "Team",
+          "title": "Set up 500 athletes in one go",
+          "summary": "Assign athletes to coaches straight from a spreadsheet, through Claude or ChatGPT.",
+          "lead": "Connect augo to Claude or ChatGPT and assign athletes to coaches straight from a spreadsheet. Keep assignments in sync with your own system, and create group chats the same way. Same rule everywhere: coaches only see their own athletes.",
+          "steps": [
+            "Add augo as a connector in Claude or ChatGPT.",
+            "Share your sheet of athletes and coaches.",
+            "Ask it to assign everyone and create the group chats."
+          ],
+          "specs": [
+            {
+              "label": "Works with",
+              "value": "Claude and ChatGPT"
+            },
+            {
+              "label": "Does",
+              "value": "Assigns coaches, creates group chats"
+            },
+            {
+              "label": "Access",
+              "value": "Coaches see only their athletes"
+            }
+          ],
+          "proof": ""
+        },
+        {
+          "id": "t-billing",
+          "category": "Team",
+          "title": "Coaches are free. One bill.",
+          "summary": "Pay per athlete, not per coach. From 50 athletes, the price per athlete drops.",
+          "lead": "Billing sits with the team owner, and an athlete shared by two coaches counts once. From 50 athletes, the price per athlete drops as your roster grows. Already on augo? We move your subscription over.",
+          "steps": [
+            "The team owner holds the subscription.",
+            "Add as many coaches as you need, free.",
+            "Pay per athlete; a shared athlete counts once."
+          ],
+          "specs": [
+            {
+              "label": "Coaches",
+              "value": "Free"
+            },
+            {
+              "label": "You pay",
+              "value": "Per athlete, on one bill"
+            },
+            {
+              "label": "50+ athletes",
+              "value": "Lower price per athlete"
+            }
+          ],
+          "proof": ""
+        }
+      ]
+    },
     "devices": {
       "eyebrow": "Devices",
       "title": "Where you use augo",
@@ -1794,6 +2031,7 @@
       "what": "What it does",
       "coaches": "Coaches",
       "athletes": "Athletes",
+      "teams": "Teams",
       "migration": "Migration",
       "setup": "Devices, integrations and migration"
     },
@@ -1857,6 +2095,10 @@
         {
           "question": "Can I try every feature before paying?",
           "answer": "Yes. Every coach starts with a 14-day free trial, no credit card needed. If you need longer to decide, just ask us."
+        },
+        {
+          "question": "Does augo work for coaching teams?",
+          "answer": "Yes. A team gets one workspace for every coach and athlete, decides which coaches see which athletes, and shares a team workout library. Experts like nutritionists, mental coaches and physios join as coaches. Coaches are free: the team pays per athlete, on one bill, and from 50 athletes the price per athlete drops."
         }
       ]
     },

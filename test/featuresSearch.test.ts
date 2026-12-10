@@ -9,6 +9,7 @@ const f = en.features
 const { index, hits } = buildFeaturesSearch({
     coach: f.coach.items,
     athlete: f.athlete.items,
+    team: f.team.items,
     migration: f.migration.item,
     devices: {
         title: f.devices.title,
@@ -35,6 +36,10 @@ describe('features page search', () => {
         ['oura', '#recovery'],
         ['hrv', '#recovery'],
         ['do my athletes pay', '#a-free'],
+        ['nutritionist', '#t-experts'],
+        ['assign athletes to coaches from a spreadsheet', '#t-connector'],
+        ['volume pricing', '#t-billing'],
+        ['team library', '#t-library'],
         ['trainingpeaks migration', '#switching'],
         ['ftp', '#zones'],
         ['upload lab results', '#files'],
@@ -64,6 +69,7 @@ describe('features page search suggestions', () => {
         const built = buildFeaturesSearch({
             coach: lf.coach.items,
             athlete: lf.athlete.items,
+            team: lf.team.items,
             migration: lf.migration.item,
             devices: { title: lf.devices.title, lead: lf.devices.lead, text: [lf.devices.coach.body, lf.devices.athlete.body] },
             integrations: {
